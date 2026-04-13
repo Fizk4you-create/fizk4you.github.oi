@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIZK4YOU WEBSITE</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+nav h1{
+color:#00f7ff;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li{
+cursor:pointer;
+transition:0.3s;
+}
+
+nav ul li:hover{
+color:#00f7ff;
+}
+
+/* HERO */
+.hero{
+padding:120px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.8;
+margin-bottom:25px;
+}
+
+.btn{
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:#00f7ff;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* CARD */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:20px;
+width:250px;
+backdrop-filter:blur(10px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+background:rgba(255,255,255,0.2);
+}
+
+footer{
+padding:20px;
+background:rgba(0,0,0,0.4);
+margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h1>FIZK4YOU</h1>
+<ul>
+<li>Home</li>
+<li>About</li>
+<li>Service</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<section class="hero">
+<h2>WELCOME TO FIZK4YOU STORE 🚀</h2>
+<p>Website keren dengan desain modern dan futuristik</p>
+<button class="btn" onclick="alert('Selamat datang di FIZK4YOU STORE 🔥')">Mulai</button>
+</section>
+
+<section class="container">
+
+<div class="card">
+<h3>🔥 Desain Keren</h3>
+<p>Tampilan modern dan elegan untuk website kamu.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Cepat</h3>
+<p>Website ringan dan cepat di semua perangkat.</p>
+</div>
+
+<div class="card">
+<h3>💎 Premium</h3>
+<p>Desain premium cocok untuk store atau bisnis online.</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 FIZK4YOU STORE</p>
+</footer>
+
+<script>
+console.log("Website FIZK4YOU aktif 🔥");
+</script>
+
+</body>
+</html>
